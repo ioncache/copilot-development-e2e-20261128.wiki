@@ -1,8 +1,8 @@
 {
   "approval": "129ed6f42f95262bc0d1a8a5fe972893014759628bbdb7b16da1735fc48b9999",
-  "assignment": "A0007",
+  "assignment": "A0010",
   "code_commit": "2df414f8f6423f80f6aabec227aed2405403c299",
-  "consumed_assignments": 7,
+  "consumed_assignments": 10,
   "history": [
     {
       "attempt": 1,
@@ -82,9 +82,45 @@
       "before_snapshot": "9e496a1269de26f7b94b778f9d01d26b6e767ef6c5329a040af11611898402bd",
       "code_commit": "2df414f8f6423f80f6aabec227aed2405403c299",
       "id": "A0007",
+      "outcome": "complete",
+      "report_digest": "534185b92862f253feea7d339f9f9ba26e726aaf3796007f6d43db82165de11e",
+      "role": "audit-initial",
+      "task": null,
+      "worker_digest": null
+    },
+    {
+      "attempt": 1,
+      "audit_disabled": null,
+      "before_snapshot": "9e496a1269de26f7b94b778f9d01d26b6e767ef6c5329a040af11611898402bd",
+      "code_commit": "2df414f8f6423f80f6aabec227aed2405403c299",
+      "id": "A0008",
+      "outcome": "complete",
+      "report_digest": "386fee7494bb29495225f3c722d46ad11695bf5fc525d73a08e862a3d4cd9e8e",
+      "role": "review",
+      "task": null,
+      "worker_digest": null
+    },
+    {
+      "attempt": 1,
+      "audit_disabled": null,
+      "before_snapshot": "9e496a1269de26f7b94b778f9d01d26b6e767ef6c5329a040af11611898402bd",
+      "code_commit": "2df414f8f6423f80f6aabec227aed2405403c299",
+      "id": "A0009",
+      "outcome": "complete",
+      "report_digest": "6a017a1077d06191360458c9e0f8b6832fdadd16b32adcfdcd382c17f8642a43",
+      "role": "commit",
+      "task": null,
+      "worker_digest": null
+    },
+    {
+      "attempt": 1,
+      "audit_disabled": false,
+      "before_snapshot": "9e496a1269de26f7b94b778f9d01d26b6e767ef6c5329a040af11611898402bd",
+      "code_commit": "2df414f8f6423f80f6aabec227aed2405403c299",
+      "id": "A0010",
       "outcome": "reserved",
       "report_digest": null,
-      "role": "audit-initial",
+      "role": "audit-final",
       "task": null,
       "worker_digest": null
     }
@@ -218,8 +254,88 @@
     {
       "actual_effort": "medium",
       "actual_model": "claude-sonnet-5.5",
+      "assignment": "A0009",
+      "record_digest": "e9ca883ddbddb5d8725f0cb2b6e6cd1f01265ed5acbd283456a2bb0d6dfc170f",
+      "role": "commit",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "native-workflow"
+    },
+    {
+      "actual_effort": "medium",
+      "actual_model": "claude-sonnet-5.5",
+      "assignment": "A0008",
+      "record_digest": "0447bb8fc6edbd98e0789fb28a4ade1b484d49c4c57bcb3f18e83b5503f5f9f3",
+      "role": "reviewer",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "native-workflow"
+    },
+    {
+      "actual_effort": "medium",
+      "actual_model": "claude-sonnet-5.5",
+      "assignment": "A0008",
+      "record_digest": "6815e5e12c0360655302e1b1c9707a1ebc3dcc159c6a6fb267d1bfb45d0afabe",
+      "role": "review-owner",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "native-workflow"
+    },
+    {
+      "actual_effort": "medium",
+      "actual_model": "claude-sonnet-5.5",
+      "assignment": "A0008",
+      "record_digest": "a274b41c3326d4241903802959fefd93bf1db44dba0fdd15b9e1167e1a9fa421",
+      "role": "review-owner",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "native-workflow"
+    },
+    {
+      "actual_effort": "medium",
+      "actual_model": "claude-sonnet-5.5",
+      "assignment": "A0008",
+      "record_digest": "1a2e479a1086de2d059c01515c4cdebac12a6e678080c14c2fc6729fae21f43c",
+      "role": "review-owner",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "native-workflow"
+    },
+    {
+      "actual_effort": "medium",
+      "actual_model": "claude-sonnet-5.5",
+      "assignment": "A0008",
+      "record_digest": "e8d7997762c1232ae56719f07cd88b8d0b6ed27f76e866ad637acfe7a24fceec",
+      "role": "reviewer",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "native-workflow"
+    },
+    {
+      "actual_effort": "medium",
+      "actual_model": "claude-sonnet-5.5",
+      "assignment": "A0008",
+      "record_digest": "3028db79375dcb381da7bdc7f4a1012874503cc4e2f37e2774c7dd74facacc12",
+      "role": "reviewer",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "native-workflow"
+    },
+    {
+      "actual_effort": "medium",
+      "actual_model": "claude-sonnet-5.5",
       "assignment": "A0004",
       "record_digest": "37fd93ce76fee8e4917265c006e49b2e16bda2ff409078c4113dbee884baa49d",
+      "role": "reviewer",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "native-workflow"
+    },
+    {
+      "actual_effort": "medium",
+      "actual_model": "claude-sonnet-5.5",
+      "assignment": "A0008",
+      "record_digest": "bcaca0b68dee3d29845b4f315aa201ea6c9d852fd19cdee9f9c57c3aa1503d81",
       "role": "reviewer",
       "selected_effort": null,
       "selected_model": null,
@@ -246,10 +362,170 @@
       "source": "native-workflow"
     },
     {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0008",
+      "record_digest": "c41202d9d1fe9e54154805fdde0d9208fa245b8e9a8bd5b14f878d47f8fe20bb",
+      "role": "review-owner",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "unavailable"
+    },
+    {
       "actual_effort": "medium",
       "actual_model": "claude-sonnet-5.5",
       "assignment": "A0004",
       "record_digest": "fe937722cfbcc5b4edccc206c8c7f43501bc400d7fc2994c3d93e11bba9d7d0d",
+      "role": "reviewer",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "native-workflow"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0008",
+      "record_digest": "f0fd636989bec9fcad5b4bac02252f6ed89cdc5665bb01480bf2cfb31c5c6126",
+      "role": "reviewer",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0008",
+      "record_digest": "b2d6e6e8b81bce5b6fbcd5e3e3c2fc5f4533e158c255429de21ccea7a7cbfa87",
+      "role": "reviewer",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0008",
+      "record_digest": "20a490c74aebdcd1702dcb96872839958ca8394d5dcca5aa984a0509179dfe22",
+      "role": "reviewer",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0008",
+      "record_digest": "86047be3881560bad92f143f22bc7cf36a7a37d3c036d706d90246144552f139",
+      "role": "reviewer",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0008",
+      "record_digest": "234fc18fa431c5a1d036fb2e199e7e28706759cec64281dc453545dc335a05bc",
+      "role": "reviewer",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0008",
+      "record_digest": "89ddf08926076a553376eb00a182d4be68adb46d8bb49aab4637eb253b394e0e",
+      "role": "reviewer",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0008",
+      "record_digest": "d981b4c6dbfc097e6177ef3b443f98e4a4b8cc450f37ba66e9a4668d7510f69f",
+      "role": "reviewer",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0008",
+      "record_digest": "272a82040a615fa023827e5b12f2f06ef7d70bb0fa83388742b99e004f3e5d31",
+      "role": "reviewer",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0008",
+      "record_digest": "4d1eea48e0b5b4802ef79ad3e8106deb3a0fb1353c6136aee3e9be73381e81f3",
+      "role": "reviewer",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0008",
+      "record_digest": "6bc591602b27ac83e24b1bc095fd9e09aa2de97a0aa1c82ed2bba0d15c55392e",
+      "role": "reviewer",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0008",
+      "record_digest": "f17f57582928f70433183a4831ae4d0ff4fc44c9ba880637533ba5673c406c3f",
+      "role": "reviewer",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": "medium",
+      "actual_model": "claude-sonnet-5.5",
+      "assignment": "A0008",
+      "record_digest": "581bb63e5fa274d34829fed269c1600b0f844e54c73600f4451d78151ee53dfc",
+      "role": "reviewer",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "native-workflow"
+    },
+    {
+      "actual_effort": "medium",
+      "actual_model": "claude-sonnet-5.5",
+      "assignment": "A0008",
+      "record_digest": "40d6b192b2fc3c89f276a77c1dee5c85365be722a13289a429959a6b24ec44e9",
+      "role": "reviewer",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "native-workflow"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0008",
+      "record_digest": "b74965020cf545ad82ebb4e1a8639c40a2a488c3682892e650b5c5ae6d1bec77",
+      "role": "review-owner",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": "medium",
+      "actual_model": "claude-sonnet-5.5",
+      "assignment": "A0008",
+      "record_digest": "38af01a933a65cdc17909f0c43145620b7707f1b3493e7467d541a424f1c4fb6",
       "role": "reviewer",
       "selected_effort": null,
       "selected_model": null,
@@ -278,6 +554,16 @@
     {
       "actual_effort": "medium",
       "actual_model": "claude-sonnet-5.5",
+      "assignment": "A0008",
+      "record_digest": "171c776295ad6913845e371df50139c594a75e822fe452bc678d2696fdea2c2d",
+      "role": "reviewer",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "native-workflow"
+    },
+    {
+      "actual_effort": "medium",
+      "actual_model": "claude-sonnet-5.5",
       "assignment": "A0004",
       "record_digest": "996383b0ff9ff9246529e63efb38231d5060651ec5b470f8ded5859409f303a2",
       "role": "reviewer",
@@ -298,6 +584,16 @@
     {
       "actual_effort": "medium",
       "actual_model": "claude-sonnet-5.5",
+      "assignment": "A0007",
+      "record_digest": "c06e21ea6930ba3415e13708d62f89c5faf909f02448273ae2e6f63e0b775902",
+      "role": "audit-initial",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "native-workflow"
+    },
+    {
+      "actual_effort": "medium",
+      "actual_model": "claude-sonnet-5.5",
       "assignment": "A0004",
       "record_digest": "d7a492057749ae4860384138d455caa4e458ccc5783d3a72aeb7a3e5968e00f3",
       "role": "review-owner",
@@ -308,12 +604,72 @@
     {
       "actual_effort": "medium",
       "actual_model": "claude-sonnet-5.5",
+      "assignment": "A0008",
+      "record_digest": "67bfa6c7f118df89b5ff46446121e891cd9dda9b65c2d93d685d478aba05ef88",
+      "role": "reviewer",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "native-workflow"
+    },
+    {
+      "actual_effort": "medium",
+      "actual_model": "claude-sonnet-5.5",
+      "assignment": "A0008",
+      "record_digest": "b09b729113ce3f713861796abe5b1a161ce01c8095a81be0c4a31db20dc5f7ba",
+      "role": "reviewer",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "native-workflow"
+    },
+    {
+      "actual_effort": "medium",
+      "actual_model": "claude-sonnet-5.5",
+      "assignment": "A0008",
+      "record_digest": "5c2198c2ea997cc6fa6a1647727b024fc4c9802b30e9b13e070bdac4a77af8f9",
+      "role": "reviewer",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "native-workflow"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0010",
+      "record_digest": "4c05b7d5bb45a8ad9493c4c36222b8444189bdaf09d3af9da7156d9bd46c9711",
+      "role": "audit-final",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": "medium",
+      "actual_model": "claude-sonnet-5.5",
       "assignment": "A0004",
       "record_digest": "db7a10040284f6f9b1eb44cb17207953338ab4507a5c157712ff4f6ce778a613",
       "role": "reviewer",
       "selected_effort": null,
       "selected_model": null,
       "source": "native-workflow"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0008",
+      "record_digest": "f09e4a65a07d993d53483a80a9e736090a5bc9f82f8c56e6f9bde3a25c0631d8",
+      "role": "review-owner",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0009",
+      "record_digest": "4cc008d74f1f8953f20f04b3268da86408673a6b1e901585126cc5339a8dded2",
+      "role": "commit",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "unavailable"
     },
     {
       "actual_effort": null,
@@ -558,6 +914,12 @@
         "model": null
       }
     ],
+    "audit-final": [
+      {
+        "effort": null,
+        "model": null
+      }
+    ],
     "audit-initial": [
       {
         "effort": null,
@@ -728,10 +1090,131 @@
         }
       ],
       "snapshot": "ae0fb239853b0778593b65c9b6ca5eed4d6d31ba0ec82586af7df4a6263c00fa"
+    },
+    {
+      "assignment_ids": [
+        "A0008"
+      ],
+      "available": true,
+      "base": "d6a1aea80dcedee96511d9e4f34c03622bb5eeaa",
+      "events": [
+        {
+          "evidence_digest": "1c70d3a53eef5a22936318605d40b5b41b71e386ae3d116455650ba660e189ed",
+          "sequence": 1,
+          "snapshot": "9e496a1269de26f7b94b778f9d01d26b6e767ef6c5329a040af11611898402bd",
+          "time": "2026-11-28T18:58:47.924228+00:00",
+          "type": "start_review"
+        },
+        {
+          "checks": [
+            "passed",
+            "passed"
+          ],
+          "evidence_digest": "db03269cd303d8eec376ff2c883674dfef984a72b30d647c48ed5a7587f2ec3c",
+          "passes": [
+            {
+              "record_digest": "82ef31b64ddc7dd16d0bc8ca6e3ae9330943de216540828afaea8f97bcd460b5",
+              "worker_digest": null
+            },
+            {
+              "record_digest": "05e1873f247e3c8caaac61e2fcae6b7ce6862ce3964435421ebf5d32f0d46ea3",
+              "worker_digest": null
+            },
+            {
+              "record_digest": "3d4138a16de60946c61fcb74d5a9f42b31a8d6e3d4ee35812bf0ee6dbf065597",
+              "worker_digest": null
+            },
+            {
+              "record_digest": "45914e95ad18ae12ccd4af1941d73921bff1466700c44cb4f306a8ac820764e5",
+              "worker_digest": null
+            },
+            {
+              "record_digest": "70d2c96b82efb0b72eb19a4c5c192f71f540a7997a9dae55a6a9df2a4a972c1d",
+              "worker_digest": null
+            },
+            {
+              "record_digest": "b514af010e0ac615a4feb8c60bcce99926da04ae85cdb27a50080a6dbf6a369e",
+              "worker_digest": null
+            },
+            {
+              "record_digest": "2da46e3ab5edee81cb2200797f38e061ed43a9c1ab2bb639515730ae68c2c51a",
+              "worker_digest": null
+            },
+            {
+              "record_digest": "aa733dfe5ba397328ed1dd318b23803954087a9666801436631ca591e8fdd4f7",
+              "worker_digest": null
+            },
+            {
+              "record_digest": "1cb55bc06c10794a705ff00281698e80dfbbbc2a157929eedf0815a62afc3be0",
+              "worker_digest": null
+            },
+            {
+              "record_digest": "4c2cd97604322d37ad87e58e789ff49f7d57ee47843a158918eab00cd65ebfe9",
+              "worker_digest": null
+            },
+            {
+              "record_digest": "633ced2cf9c145f3e9177c0448d3c64fa30dd33258cc4af9073c9e82601ea4a8",
+              "worker_digest": null
+            }
+          ],
+          "sequence": 2,
+          "snapshot": "9e496a1269de26f7b94b778f9d01d26b6e767ef6c5329a040af11611898402bd",
+          "time": "2026-11-28T19:00:41.899990+00:00",
+          "type": "review_done"
+        },
+        {
+          "evidence_digest": "bdda5eccb6f71a1f51780f6a13dfb3d279a18772eefc971ed5e00576e2e867c1",
+          "sequence": 3,
+          "snapshot": "9e496a1269de26f7b94b778f9d01d26b6e767ef6c5329a040af11611898402bd",
+          "time": "2026-11-28T19:00:45.498664+00:00",
+          "type": "advance"
+        }
+      ],
+      "findings": [],
+      "fix_cycles": 0,
+      "history_digest": "80b0981e81425fb55a85be521d571bdee6315f5d84dc6ab69df366f37c27dac6",
+      "id": "0b50a7ce3da0450ba3db44fa5625a148",
+      "limits": {
+        "inner": 1,
+        "outer": 2
+      },
+      "loops": 1,
+      "outcome": "completed",
+      "passes": [
+        {
+          "assessed": 0,
+          "assigned": 0,
+          "categories": [
+            "code-complexity",
+            "comments",
+            "correctness",
+            "design-coherence",
+            "documentation",
+            "integration",
+            "performance",
+            "privacy",
+            "security",
+            "test-coverage",
+            "unit-tests"
+          ],
+          "checks": [
+            "passed",
+            "passed"
+          ],
+          "complete": true,
+          "invalidated": false,
+          "kind": "review",
+          "name": "First review",
+          "results": [],
+          "settled": true,
+          "to_fix": 0
+        }
+      ],
+      "snapshot": "9e496a1269de26f7b94b778f9d01d26b6e767ef6c5329a040af11611898402bd"
     }
   ],
   "run": "f92a4d677e1a44a6a59bf1149ec2bf97",
   "schema": 2,
   "snapshot": "9e496a1269de26f7b94b778f9d01d26b6e767ef6c5329a040af11611898402bd",
-  "stage": "audit-initial"
+  "stage": "audit-final"
 }
