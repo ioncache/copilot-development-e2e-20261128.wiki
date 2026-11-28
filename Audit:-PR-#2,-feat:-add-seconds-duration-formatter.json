@@ -1,0 +1,753 @@
+{
+  "approval": "7df4ce34b175102cc3052c640f995e1b2d7c6609f17e3084c58f47aebe040b9f",
+  "assignment": "A0007",
+  "code_commit": "4b140ff092a2cacdf5a07eeb0e30a724fc8934e7",
+  "consumed_assignments": 7,
+  "history": [
+    {
+      "attempt": 1,
+      "audit_disabled": null,
+      "before_snapshot": null,
+      "code_commit": null,
+      "id": "A0001",
+      "outcome": "complete",
+      "report_digest": "0d46a9de20fe402f545c4965dfab5ebc1f40458b804a20bc6a7e8d07abde63f5",
+      "role": "preflight",
+      "task": null,
+      "worker_digest": null
+    },
+    {
+      "attempt": 1,
+      "audit_disabled": null,
+      "before_snapshot": null,
+      "code_commit": null,
+      "id": "A0002",
+      "outcome": "complete",
+      "report_digest": "cadf8b68446ce72771855741ef1319e7157ceb60f0d03c6735e9046bac720187",
+      "role": "prepare",
+      "task": null,
+      "worker_digest": null
+    },
+    {
+      "attempt": 1,
+      "audit_disabled": null,
+      "before_snapshot": "9ac917865899cf44397fdfe426be9481a0eddab2a2ce45513533ccaeca5e3480",
+      "code_commit": "d6a1aea80dcedee96511d9e4f34c03622bb5eeaa",
+      "id": "A0003",
+      "outcome": "complete",
+      "report_digest": "759d5372ba47d6b5d34e8f3fca1d988a033d93c332a20e9c10e568bee5dd13e8",
+      "role": "implement",
+      "task": "duration",
+      "worker_digest": null
+    },
+    {
+      "attempt": 1,
+      "audit_disabled": null,
+      "before_snapshot": "d32ba3e87113c810ae422c1c0dba898b9d6ec238f6b2d890ce05ba19694c58ae",
+      "code_commit": "d6a1aea80dcedee96511d9e4f34c03622bb5eeaa",
+      "id": "A0004",
+      "outcome": "complete",
+      "report_digest": "c92bb991d8aa96bd50d4bf98ad0c9f1773644cbcbcf0c3011bfe3fd3f6841757",
+      "role": "review",
+      "task": "duration",
+      "worker_digest": null
+    },
+    {
+      "attempt": 1,
+      "audit_disabled": null,
+      "before_snapshot": "d32ba3e87113c810ae422c1c0dba898b9d6ec238f6b2d890ce05ba19694c58ae",
+      "code_commit": "d6a1aea80dcedee96511d9e4f34c03622bb5eeaa",
+      "id": "A0005",
+      "outcome": "complete",
+      "report_digest": "9bb1fd6a43ffa38ec94d7d1794b5b314ba2c029ad6fbd063164649204eb5b0d7",
+      "role": "commit",
+      "task": "duration",
+      "worker_digest": null
+    },
+    {
+      "attempt": 1,
+      "audit_disabled": null,
+      "before_snapshot": "b9274b5d73d0c1ddf216ca32db98c8e5b42fed7cb8c1b5990dc76df155e26a9e",
+      "code_commit": "4b140ff092a2cacdf5a07eeb0e30a724fc8934e7",
+      "id": "A0006",
+      "outcome": "complete",
+      "report_digest": "877c5554d9792dc7eb786471ac188f46c54a1b078677e8faebb82f822b5d213b",
+      "role": "draft",
+      "task": null,
+      "worker_digest": null
+    },
+    {
+      "attempt": 1,
+      "audit_disabled": false,
+      "before_snapshot": "b9274b5d73d0c1ddf216ca32db98c8e5b42fed7cb8c1b5990dc76df155e26a9e",
+      "code_commit": "4b140ff092a2cacdf5a07eeb0e30a724fc8934e7",
+      "id": "A0007",
+      "outcome": "reserved",
+      "report_digest": null,
+      "role": "audit-initial",
+      "task": null,
+      "worker_digest": null
+    }
+  ],
+  "inputs": [
+    {
+      "digest": "f12210b4b2ade8a2bd79149815b052bc7b7604e622fbf60bbfd4df1d99825f39",
+      "role": "requirements"
+    },
+    {
+      "digest": "29e2d13fe69d5d6d0c2f75499c11c1936c1f9f4ab0d1e558d1fd8bb08b5c4cb7",
+      "role": "design"
+    },
+    {
+      "digest": "51a6f9fa30f80de715112b2aa37cc1db041b87c50600a693be3d77cec9abf604",
+      "role": "plan"
+    }
+  ],
+  "limitations": [
+    "Publication-reviewed narrative is supplied evidence, not independently proven truth.",
+    "Private inputs, prompts, source objects and raw reports are excluded.",
+    "Missing history remains unavailable; this is not a complete native execution log.",
+    "Hashes detect changed evidence but do not authenticate authors or prove isolation.",
+    "An empty regression list means no relationship was supplied, not no regressions.",
+    "Selected models are requests, not observations; null actual identities remain unknown.",
+    "Native model observations are supplied evidence, not independently authenticated."
+  ],
+  "limits": {
+    "assignments": 14,
+    "attempts": 1,
+    "fix_cycles": 1,
+    "review_dispatches": 72,
+    "review_loops": 2
+  },
+  "metrics": {
+    "cost": null,
+    "tokens": null,
+    "worker_durations": null
+  },
+  "models": [
+    {
+      "actual_effort": "medium",
+      "actual_model": "claude-sonnet-5.5",
+      "assignment": "A0004",
+      "record_digest": "10afd7759df1cf47d4bd6f4bca672bef47b2d69908c566561017f9bad61346f4",
+      "role": "reviewer",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "native-workflow"
+    },
+    {
+      "actual_effort": "medium",
+      "actual_model": "claude-sonnet-5.5",
+      "assignment": "A0004",
+      "record_digest": "e92962a5cd9d5a79f2f49c2455adfe200baa5c9a2ed1d223f84bc075ba1a522e",
+      "role": "reviewer",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "native-workflow"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0002",
+      "record_digest": "af11d35c7a0f414dd09714496e0f0a1f7865b7b2bd3457837b5a876aae949859",
+      "role": "prepare",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0004",
+      "record_digest": "edd5c858d89f6c3f1003c29fc4cb818ea5282f5a8c1eade14f942901c14d5d95",
+      "role": "adjudicator",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0005",
+      "record_digest": "d7e949bd76b5efbc7d250a8b7e5fa3edaf61f2bfb0a3810f21727bbb895b7577",
+      "role": "commit",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": "medium",
+      "actual_model": "claude-sonnet-5.5",
+      "assignment": "A0004",
+      "record_digest": "759f022fd7a17633643e9cebc45583bd19b919c000187205b236f37ab4a4d84c",
+      "role": "reviewer",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "native-workflow"
+    },
+    {
+      "actual_effort": "medium",
+      "actual_model": "claude-sonnet-5.5",
+      "assignment": "A0003",
+      "record_digest": "9cc48126bb8ba2d1b8594b7310d99f522f58e5120e7c6ef92ca6da807b0a64f3",
+      "role": "implement",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "native-workflow"
+    },
+    {
+      "actual_effort": "medium",
+      "actual_model": "claude-sonnet-5.5",
+      "assignment": "A0005",
+      "record_digest": "ea30bd8f7f98b9d895d67e1b5e4648c51b6c59c036a4485bdd4a37c57ebd515b",
+      "role": "commit",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "native-workflow"
+    },
+    {
+      "actual_effort": "medium",
+      "actual_model": "claude-sonnet-5.5",
+      "assignment": "A0002",
+      "record_digest": "a68709854d6625799f435265cd5d44b648fc514a00fbfcb4aa5b7a64a199ff3c",
+      "role": "prepare",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "native-workflow"
+    },
+    {
+      "actual_effort": "medium",
+      "actual_model": "claude-sonnet-5.5",
+      "assignment": "A0004",
+      "record_digest": "6eb9ac042512801a82a304c6a02fe3c01d721b43e561b83ae45d2d912b34924d",
+      "role": "reviewer",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "native-workflow"
+    },
+    {
+      "actual_effort": "medium",
+      "actual_model": "claude-sonnet-5.5",
+      "assignment": "A0004",
+      "record_digest": "d498fb71ea284a74df2d4eea269a734279e37c8d8fcfbd0ec0451d17109c2354",
+      "role": "reviewer",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "native-workflow"
+    },
+    {
+      "actual_effort": "medium",
+      "actual_model": "claude-sonnet-5.5",
+      "assignment": "A0001",
+      "record_digest": "1334420477d46b5e8a53d3b35d2579aa214ec4773f52f616548ff40a377cc724",
+      "role": "preflight",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "native-workflow"
+    },
+    {
+      "actual_effort": "medium",
+      "actual_model": "claude-sonnet-5.5",
+      "assignment": "A0004",
+      "record_digest": "1213c1de1bc1c7e3bd4f5d9f2e371407d94f9c82bb513c9f5f626aed6c4b668b",
+      "role": "review-owner",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "native-workflow"
+    },
+    {
+      "actual_effort": "medium",
+      "actual_model": "claude-sonnet-5.5",
+      "assignment": "A0004",
+      "record_digest": "308b99b56cf6bbf79c175668a8ddd5b0616395d4d6e56dfe7ff7f82bf68b3cba",
+      "role": "review-owner",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "native-workflow"
+    },
+    {
+      "actual_effort": "medium",
+      "actual_model": "claude-sonnet-5.5",
+      "assignment": "A0004",
+      "record_digest": "7c1f7c4bae33b9200562aa5d9b5d76617f4ad44f77aaad4009844fecd692f579",
+      "role": "reviewer",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "native-workflow"
+    },
+    {
+      "actual_effort": "medium",
+      "actual_model": "claude-sonnet-5.5",
+      "assignment": "A0004",
+      "record_digest": "d31577193f6cbf52addea45dad1e91e51e9314b340cc1d12fc0c53647ff2330f",
+      "role": "reviewer",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "native-workflow"
+    },
+    {
+      "actual_effort": "medium",
+      "actual_model": "claude-sonnet-5.5",
+      "assignment": "A0004",
+      "record_digest": "d6828bd53b3c91728ce5214e8a044fa9df793a06c83ce2f44a7370d44cf9c44d",
+      "role": "adjudicator",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "native-workflow"
+    },
+    {
+      "actual_effort": "medium",
+      "actual_model": "claude-sonnet-5.5",
+      "assignment": "A0006",
+      "record_digest": "d7b866d70437108ded40fa24209f257bb2c297dd1abbe77a32c19ade2bf90ace",
+      "role": "draft",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "native-workflow"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0007",
+      "record_digest": "82f348bce20f4827ecaf89548507bbb3eef86da66863b385c86d5cc7766b52e7",
+      "role": "audit-initial",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": "medium",
+      "actual_model": "claude-sonnet-5.5",
+      "assignment": "A0004",
+      "record_digest": "9debca2ab6efd57808d2565290194e6a25eeea4298c6ece2a11a71e662d8c58d",
+      "role": "reviewer",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "native-workflow"
+    },
+    {
+      "actual_effort": "medium",
+      "actual_model": "claude-sonnet-5.5",
+      "assignment": "A0004",
+      "record_digest": "18ae009a2868632cf1dc547c1a098b328e75cf50a75c0741ff33e0d04db8382d",
+      "role": "reviewer",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "native-workflow"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0004",
+      "record_digest": "1b5d31a302ae7c1fbc0fef1bccaac08da117d583a3536aaabc5c88662e4154e1",
+      "role": "review-owner",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0001",
+      "record_digest": "1d9c28a92b39b414f18f60bc2b1157d0c40eb8e2ff96a4155481a6b27ca8d4f3",
+      "role": "preflight",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0004",
+      "record_digest": "62a88c783f867d2373795f77d8193ce95b2ad45049b512dfd2d5faf6320e424b",
+      "role": "review-owner",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0006",
+      "record_digest": "cc8918ce254b20401cb665bc2480aa4c9c1465fdd78a02fd0a012d488e5cb676",
+      "role": "draft",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0003",
+      "record_digest": "6258dcd4224764dcf0e96a25d2b2ab0ba5fea13684c27ddc8e94c99ca8b4d90d",
+      "role": "implement",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0004",
+      "record_digest": "8082b53049394cfd57b2327aa456533388d2f99d0cde2be86f101cbab6861c87",
+      "role": "review-owner",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0004",
+      "record_digest": "017510c914a090d208439c36631819c8661fa3c3d17f092f35b05e6f308a97d5",
+      "role": "reviewer",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0004",
+      "record_digest": "bc33e54c5844b4321c61acd8da7a64d323d4b31adc3455ec5986c525f1af51d6",
+      "role": "reviewer",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0004",
+      "record_digest": "7c970d97f7253fd1018babcfd637dc21e65cdb6d473c27294aa4b314d7296cd9",
+      "role": "reviewer",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0004",
+      "record_digest": "1f6cd4a488c2d66a937668df7d597e4c1b499eaa3f86f29ff2a11ffbdf7ba5f2",
+      "role": "reviewer",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0004",
+      "record_digest": "17cd25aa424a5158a678fa58b9313b55b713986662c335571a16148f2e4e35ed",
+      "role": "reviewer",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0004",
+      "record_digest": "7f2a4ca07cddbf3ed22d9ed3e5f30823b59ab1125115784ce8016cb6fc3b2f62",
+      "role": "reviewer",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0004",
+      "record_digest": "1de960c68d3534108b557215682f57fa3dcacb7ff0396417fca804fa650abc11",
+      "role": "reviewer",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0004",
+      "record_digest": "4f8b44d992d72df3f0a5fc90ddc461910bb6c9a076f8a71dd2e00aeb55115a3c",
+      "role": "reviewer",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0004",
+      "record_digest": "b6a3d7514a67907a06e83449fbe3e17eab5aaba0d1df54603c25c7be6342142b",
+      "role": "reviewer",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0004",
+      "record_digest": "6e1b7d172d3f06e92099000488f726ca7ade0907c1b194b81d2199c28d2f5ac3",
+      "role": "reviewer",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": null,
+      "actual_model": null,
+      "assignment": "A0004",
+      "record_digest": "942616317cadb9c2020b866acb3a99a97d4c5409db2dea65f21032562ca94490",
+      "role": "reviewer",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "unavailable"
+    },
+    {
+      "actual_effort": "medium",
+      "actual_model": "claude-sonnet-5.5",
+      "assignment": "A0004",
+      "record_digest": "a56f91a6b85a1d965acd8ed39248cdc3d04ea60f8a8ab9350d802aab376fa871",
+      "role": "review-owner",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "native-workflow"
+    },
+    {
+      "actual_effort": "medium",
+      "actual_model": "claude-sonnet-5.5",
+      "assignment": "A0004",
+      "record_digest": "563af025a7af1ebfd27a2bd69cc6499af835c129562809b6c6ae622e3032482f",
+      "role": "reviewer",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "native-workflow"
+    },
+    {
+      "actual_effort": "medium",
+      "actual_model": "claude-sonnet-5.5",
+      "assignment": "A0004",
+      "record_digest": "24593c97e05c16ca4ce2dc829e24ccd68d0876c36418e127bf7ccd8ad3b13a95",
+      "role": "reviewer",
+      "selected_effort": null,
+      "selected_model": null,
+      "source": "native-workflow"
+    }
+  ],
+  "models_unavailable": false,
+  "pr": "duration",
+  "public": {
+    "findings": [],
+    "limitations": [
+      "Native worker identities and hidden host context are not exposed.",
+      "This is the initial audit; no final audit has been published."
+    ],
+    "method": "Eleven independent read-only review categories examined the change in one round. The ledger records no findings, observations or fixes. Reviewers could not observe hidden host context, and their native worker identities are not exposed.",
+    "not_verified": "Actual model identities of workers were not observed. Absence of findings is not proof of absence of defects. No coverage measurement was run.",
+    "regressions": [],
+    "summary": "Added a validated, documented format_duration helper for whole seconds with README usage and unit tests. The draft PR was created after one independent review round recorded no findings.",
+    "verification": [
+      {
+        "check": "python3 -m unittest discover -s tests -v",
+        "result": "Passed (3 tests) as reported by a reviewer",
+        "runner": "review worker"
+      },
+      {
+        "check": "python3 -m compileall -q duration.py tests",
+        "result": "Passed (exit 0) as reported by a reviewer",
+        "runner": "review worker"
+      }
+    ]
+  },
+  "publication": {
+    "date": "2026-11-28",
+    "head": "4b140ff092a2cacdf5a07eeb0e30a724fc8934e7",
+    "pr_url": "https://github.com/ioncache/copilot-development-e2e-20261128/pull/2",
+    "title": "feat: add seconds duration formatter"
+  },
+  "requested_models": {
+    "adjudicator": [
+      {
+        "effort": null,
+        "model": null
+      }
+    ],
+    "audit-initial": [
+      {
+        "effort": null,
+        "model": null
+      }
+    ],
+    "commit": [
+      {
+        "effort": null,
+        "model": null
+      }
+    ],
+    "draft": [
+      {
+        "effort": null,
+        "model": null
+      }
+    ],
+    "implement": [
+      {
+        "effort": null,
+        "model": null
+      }
+    ],
+    "preflight": [
+      {
+        "effort": null,
+        "model": null
+      }
+    ],
+    "prepare": [
+      {
+        "effort": null,
+        "model": null
+      }
+    ],
+    "review-owner": [
+      {
+        "effort": null,
+        "model": null
+      }
+    ],
+    "reviewer": [
+      {
+        "effort": null,
+        "model": null
+      }
+    ]
+  },
+  "reviews": [
+    {
+      "assignment_ids": [
+        "A0004"
+      ],
+      "available": true,
+      "base": "d6a1aea80dcedee96511d9e4f34c03622bb5eeaa",
+      "events": [
+        {
+          "evidence_digest": "4bac9a2f833e7d79a5a7e708cf2e2f2b10be9f9535a658175b8bebde0a19a924",
+          "sequence": 1,
+          "snapshot": "d32ba3e87113c810ae422c1c0dba898b9d6ec238f6b2d890ce05ba19694c58ae",
+          "time": "2026-11-28T21:14:17.111785+00:00",
+          "type": "start_review"
+        },
+        {
+          "checks": [
+            "passed",
+            "passed"
+          ],
+          "evidence_digest": "42f46ae80bc731f8df7a2c44416cc21cbee54da5a52117d348d866442e37a03e",
+          "passes": [
+            {
+              "record_digest": "4e0496ccb7eb6cb401c9ae415b9ad7a102d8ef472166d18b23bd4064c29a08b6",
+              "worker_digest": null
+            },
+            {
+              "record_digest": "981bc63e256de936cc81e47164897ec2ec6e3aee68e0fc741aa2afb462535a6a",
+              "worker_digest": null
+            },
+            {
+              "record_digest": "fea86f6fee6d3d273a06611ef93a42bb654b9381e23c9154b24120af72805ab4",
+              "worker_digest": null
+            },
+            {
+              "record_digest": "c9afcf4a41afd06bd2d6954cff7e5f538d0426d6ecab04490cd1c110d667999a",
+              "worker_digest": null
+            },
+            {
+              "record_digest": "55adfcaecd4e557141c7731ba6fc12c294ac88a3bfaa54c88d592909f0ea0d2c",
+              "worker_digest": null
+            },
+            {
+              "record_digest": "7f07fb88ccd06b9ec29296504e4e385b1f3e0d088c7fbe5edcce364ce22dc053",
+              "worker_digest": null
+            },
+            {
+              "record_digest": "e3cb33be81132357461a76be53e41a9ad7d3a34d312be44b83a78cec92b25aef",
+              "worker_digest": null
+            },
+            {
+              "record_digest": "fd7485e46a64dcf43eae3945ad682346969a4e5520f03c45b4ea869fa2396665",
+              "worker_digest": null
+            },
+            {
+              "record_digest": "9f9286fd1df69dfddb93fd4bb9d497125024a95b2561445335c8b2e3437b6e9b",
+              "worker_digest": null
+            },
+            {
+              "record_digest": "b39a41457407f6397542c0824568addd2f3357e729c6a7610fe44560bf52d74b",
+              "worker_digest": null
+            },
+            {
+              "record_digest": "678e322b72ef8ac822dffd499e0200552af4ffff5f7ed5d3cba009da404bd7cc",
+              "worker_digest": null
+            }
+          ],
+          "sequence": 2,
+          "snapshot": "d32ba3e87113c810ae422c1c0dba898b9d6ec238f6b2d890ce05ba19694c58ae",
+          "time": "2026-11-28T21:16:20.018687+00:00",
+          "type": "review_done"
+        },
+        {
+          "evidence_digest": "843db6952353e2d27859df5b161584837139cff9e5774ad56235da2a6fd1b3db",
+          "sequence": 3,
+          "snapshot": "d32ba3e87113c810ae422c1c0dba898b9d6ec238f6b2d890ce05ba19694c58ae",
+          "time": "2026-11-28T21:18:10.069299+00:00",
+          "type": "advance"
+        }
+      ],
+      "findings": [],
+      "fix_cycles": 0,
+      "history_digest": "a46546f79356128fed1eaade26fbf34642ad8b3a4aa890132f2fbdc53bbc503a",
+      "id": "94290e4771684c69ba48caa5c1941696",
+      "limits": {
+        "inner": 1,
+        "outer": 2
+      },
+      "loops": 1,
+      "outcome": "completed",
+      "passes": [
+        {
+          "assessed": 0,
+          "assigned": 0,
+          "categories": [
+            "code-complexity",
+            "comments",
+            "correctness",
+            "design-coherence",
+            "documentation",
+            "integration",
+            "performance",
+            "privacy",
+            "security",
+            "test-coverage",
+            "unit-tests"
+          ],
+          "checks": [
+            "passed",
+            "passed"
+          ],
+          "complete": true,
+          "invalidated": false,
+          "kind": "review",
+          "name": "First review",
+          "results": [],
+          "settled": true,
+          "to_fix": 0
+        }
+      ],
+      "snapshot": "d32ba3e87113c810ae422c1c0dba898b9d6ec238f6b2d890ce05ba19694c58ae"
+    }
+  ],
+  "run": "50a94748fa0d432eac11f333813d6915",
+  "schema": 2,
+  "snapshot": "b9274b5d73d0c1ddf216ca32db98c8e5b42fed7cb8c1b5990dc76df155e26a9e",
+  "stage": "audit-initial"
+}
